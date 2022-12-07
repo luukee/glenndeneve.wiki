@@ -47,7 +47,7 @@
 
 ** _Hint: you can use these same directions to add artwork to the Shop Originals page as well, just make sure you are using this URL: https://glenn.artstorefronts.com/shop-originals_
 
-1. Visiting the front end of the website, navigate to the page you want to add the new works. 
+1. Once you have uploaded the artwork(see Art Storefront - Uploading New **ORIGINAL** Work), visit the front end of the website & navigate to the page you want to add the new works. 
 
   ** _For example the Archived Originals page: https://glenn.artstorefronts.com/archived-originals or the Shop Originals page._
 
