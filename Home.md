@@ -13,7 +13,7 @@
 ![red-dot-green-dot](https://user-images.githubusercontent.com/30611098/206135377-a5930d87-b5c3-4009-a525-6df37883bf56.png)
 
 
-## Art Storefront - Uploading New ORIGINAL Work
+## Art Storefront - Uploading New **ORIGINAL** Work
 
 1. Visit "Pages" / Click the Standard Store "WAREHOUSE - ORIGINALS"/ click "PRODUCTS" tab / "ADD PRODUCT" button
 
@@ -28,7 +28,7 @@
 6. Done!
 
 
-## Art Storefront - Uploading New PRINT Work
+## Art Storefront - Uploading New **PRINT** Work
 
 1. Visit "Pages" / Click the Standard Store "**WAREHOUSE - PRINTS**"/ click "**PRODUCTS**" tab / click "**ADD PRODUCT**" button / Upload your print artwork.
 
@@ -41,30 +41,29 @@
 6. Done!
 
 
-## Art Storefront - Add new work to gallery/page
+## Art Storefront - Add new work to a page
 
-1. Visiting the front end of the website, navigate to the page you want to add the new works. For example the Archived Originals page: https://glenn.artstorefronts.com/archived-originals
+1. Visiting the front end of the website, navigate to the page you want to add the new works. 
 
-__You will need to make sure you are visiting the page from the glen.artstorefronts.com (rather than URL the glenndeneve.com URL) so you can see the buttons highlighted below:__
+  ** _For example the Archived Originals page: https://glenn.artstorefronts.com/archived-originals_
+
+  ** _You will need to make sure you are visiting the page from the [glen.artstorefronts.com](https://glenn.artstorefronts.com) (rather than URL the [glenndeneve.com](https://glenndeneve.com) URL) so you can see the buttons highlighted below:_
 
 ![glenn artstorefronts com-archived-originals](https://user-images.githubusercontent.com/30611098/206128673-5bbec631-a708-4cce-a4f5-232716237dd9.png)
 
 2. Click the "Edit Site" button to open up the edit page. 
 
-3. Here you can you will be able to hand pick the products that you want to show in the gallery/page 
+3. Here you can you will be able to hand pick the products that you want to show on the page 
 
-4. Click "ADD/REMOVE PRODUCTS" tab / Tic the artwork's radio button / Click "ADD SELECTED"
+4. Click "**ADD/REMOVE PRODUCTS**" tab / Tic the artwork's radio button / Click "**ADD SELECTED**"
 
-__Hint: you can find products easier by using the "Filter By Store:" & "Filter By Folder:" dropdowns__
+** _Hint: you can find products easier by using the "Filter By Store:" & "Filter By Folder:" dropdowns_
 
 5. "Save"
 
 6. Click the "VIEW & SORT PRODUCTS" tab / Drag & Drop the products in the order you would like.
 
 7. "Save"
-
-
-
 
 
 
