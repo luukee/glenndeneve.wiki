@@ -1,4 +1,4 @@
-## Art Storefront - Get comfortable with the "Pages" view
+## Art Storefront - "Pages" view
 
 * The "Standard Store" (see next to "**WAREHOUSE - ORIGINALS**" in image below) is used for storing items such as _Originals_, Limited Editions, Calendars, Polyptych (i.e. Multi-Panel Art), Gift Card Products, and Standard Products (mugs, books, t shirts, phone cases, etc.). Any time you are looking to add any one of those items to your Art Storefronts website, the Standard Store is the place to do it.
 
@@ -17,14 +17,28 @@
 
 1. Visit "Pages" / Click the Standard Store "WAREHOUSE - ORIGINALS"/ click "PRODUCTS" tab / "ADD PRODUCT" button
 
-2. "Type of Product" : Standard Product / "Name" the work / "How Many Products Do You Want To Create? " (create multiple products at once if you like.) / "Save"
+2. "Type of Product" : Standard Product / "Name" the work / "How Many Products Do You Want To Create? " (create multiple products at once if you like.)
 
-3. Click "ADD PHOTOS" button to add images / Scroll down to "PRODUCT OPTIONS" to enter details.
+3. "Save"
+
+4. Click "ADD PHOTOS" button to add images / Scroll down to "PRODUCT OPTIONS" to enter details.
+
+5. "Save"
+
+6. Done!
+
+
+## Art Storefront - Uploading New PRINT Work
+
+1. Visit "Pages" / Click the Standard Store "**WAREHOUSE - PRINTS**"/ click "**PRODUCTS**" tab / click "**ADD PRODUCT**" button / Upload your print artwork.
+
+2. Your artwork will show up under "Uploaded Images In None" / click "Edit" on the product to edit the details.
+
+3. To organize the new product in a category on the left tabs / Tick the product / under "Move Selected To A:" select "Folder" & select the folder in the "None" dropdown / Click "Move"
 
 4. "Save"
 
-5. Done!
-
+6. Done!
 
 
 ## Art Storefront - Add new work to gallery/page
