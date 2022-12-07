@@ -47,7 +47,7 @@
 
 ** _FIRST A HINT: you can use these same directions to add artwork to the Shop Originals page as well, just make sure you are using this URL: https://glenn.artstorefronts.com/shop-originals. Also remember that a "Page" is the same as a "Gallery"._
 
-Once you have uploaded the artwork(see [LUKE](https://github.com/luukee/glenndeneve/wiki#art-storefront---uploading-new-original-work)), visit the front end of the website & navigate to the page you want to add the new works. 
+Once you have uploaded the artwork(see [Uploading new original work](https://github.com/luukee/glenndeneve/wiki#uploading-new-original-work) instructions above), visit the front end of the website & navigate to the page you want to add the new works. 
 
   ** _For example the Archived Originals page: https://glenn.artstorefronts.com/archived-originals or the Shop Originals page._
 
