@@ -1,14 +1,14 @@
 ## Art Storefront - Get comfortable with the "Pages" view
 
-* The "Standard Store" (see next to "WAREHOUSE - ORIGINALS" in image below) is used for storing items such as Originals, Limited Editions, Calendars, Polyptych (i.e. Multi-Panel Art), Gift Card Products, and Standard Products (mugs, books, t shirts, phone cases, etc.). Any time you are looking to add any one of those items to your Art Storefronts website, the Standard Store is the place to do it.
+* The "Standard Store" (see next to "**WAREHOUSE - ORIGINALS**" in image below) is used for storing items such as _Originals_, Limited Editions, Calendars, Polyptych (i.e. Multi-Panel Art), Gift Card Products, and Standard Products (mugs, books, t shirts, phone cases, etc.). Any time you are looking to add any one of those items to your Art Storefronts website, the Standard Store is the place to do it.
 
-* The "Art Print Store" (see next to "WAREHOUSE - PRINT" in image below) is where you store images that you want to offer as unlimited (i.e. "open edition") prints on your website. It is not the place to offer Limited Editions or Originals - you would create those in a "Standard Store".
+* The "Art Print Store" (see next to "**WAREHOUSE - PRINT**" in image below) is where you store images that you want to offer as unlimited (i.e. "open edition") prints on your website. It is not the place to offer Limited Editions or Originals - you would create those in a "Standard Store".
 
 * A red dot means this page does not currently appear in your navigation menu.
 
 * A green dot means this page currently appears in your navigation menu.
 
-* From the list, the top two "WAREHOUSE - ORIGINALS" & "WAREHOUSE - PRINTS" are the __warehouses__ for your artwork. The do not show up on the front end (red dots).
+* From the list, the top two "**WAREHOUSE - ORIGINALS**" & "**WAREHOUSE - PRINTS**" are the __warehouses__ for your artwork. The do not show up on the front end (red dots).
 
 ![red-dot-green-dot](https://user-images.githubusercontent.com/30611098/206135377-a5930d87-b5c3-4009-a525-6df37883bf56.png)
 
