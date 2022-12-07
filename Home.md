@@ -1,6 +1,6 @@
 # Art Storefront HOW-TO
 
-## Art Storefront - "Pages" view
+## "Pages" view
 
 * The "Standard Store" (see next to "**WAREHOUSE - ORIGINALS**" in image below) is used for storing items such as _Originals_, Limited Editions, Calendars, Polyptych (i.e. Multi-Panel Art), Gift Card Products, and Standard Products (mugs, books, t shirts, phone cases, etc.). Any time you are looking to add any one of those items to your Art Storefronts website, the Standard Store is the place to do it.
 
@@ -15,7 +15,7 @@
 ![red-dot-green-dot](https://user-images.githubusercontent.com/30611098/206135377-a5930d87-b5c3-4009-a525-6df37883bf56.png)
 
 
-## Art Storefront - Uploading New **ORIGINAL** Work
+## Uploading New **ORIGINAL** Work
 
 1. Visit "Pages" / Click the Standard Store "WAREHOUSE - ORIGINALS"/ click "PRODUCTS" tab / "ADD PRODUCT" button
 
@@ -30,7 +30,7 @@
 6. Done!
 
 
-## Art Storefront - Uploading New **PRINT** Work
+## Uploading New **PRINT** Work
 
 1. Visit "Pages" / Click the Standard Store "**WAREHOUSE - PRINTS**"/ click "**PRODUCTS**" tab / click "**ADD PRODUCT**" button / Upload your print artwork.
 
@@ -43,9 +43,9 @@
 6. Done!
 
 
-## Art Storefront - Add new work to a page
+## Add work to a page
 
-** _FIRST A HINT: you can use these same directions to add artwork to the Shop Originals page as well, just make sure you are using this URL: https://glenn.artstorefronts.com/shop-originals_
+** _FIRST A HINT: you can use these same directions to add artwork to the Shop Originals page as well, just make sure you are using this URL: https://glenn.artstorefronts.com/shop-originals. Also remember that a "Page" is the same as a "Gallery"._
 
 Once you have uploaded the artwork(see [LUKE](https://github.com/luukee/glenndeneve/wiki#art-storefront---uploading-new-original-work)), visit the front end of the website & navigate to the page you want to add the new works. 
 
@@ -71,7 +71,7 @@ Once you have uploaded the artwork(see [LUKE](https://github.com/luukee/glennden
 
 
 
-## Art Storefront - Page Visibility on the Front End
+## Page Visibility
 
 1. Visit "Pages" / Click desired page / click "INFO" tab / Toggle "Appears In Navigation Menu?"
 
