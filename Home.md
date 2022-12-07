@@ -1,3 +1,5 @@
+# Art Storefront HOW-TO
+
 ## Art Storefront - "Pages" view
 
 * The "Standard Store" (see next to "**WAREHOUSE - ORIGINALS**" in image below) is used for storing items such as _Originals_, Limited Editions, Calendars, Polyptych (i.e. Multi-Panel Art), Gift Card Products, and Standard Products (mugs, books, t shirts, phone cases, etc.). Any time you are looking to add any one of those items to your Art Storefronts website, the Standard Store is the place to do it.
@@ -43,9 +45,11 @@
 
 ## Art Storefront - Add new work to a page
 
+** _Hint: you can use these same directions to add artwork to the Shop Originals page as well, just make sure you are using this URL: https://glenn.artstorefronts.com/shop-originals_
+
 1. Visiting the front end of the website, navigate to the page you want to add the new works. 
 
-  ** _For example the Archived Originals page: https://glenn.artstorefronts.com/archived-originals_
+  ** _For example the Archived Originals page: https://glenn.artstorefronts.com/archived-originals or the Shop Originals page._
 
   ** _You will need to make sure you are visiting the page from the [glen.artstorefronts.com](https://glenn.artstorefronts.com) (rather than URL the [glenndeneve.com](https://glenndeneve.com) URL) so you can see the buttons highlighted below:_
 
